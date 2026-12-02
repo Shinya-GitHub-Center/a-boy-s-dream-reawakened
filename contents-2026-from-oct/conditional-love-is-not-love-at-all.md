@@ -1,5 +1,5 @@
 ---
-title: "Conditional love isn’t love at all"
+title: "Conditional love is not love at all"
 description: "条件付きの愛は愛ではない笑"
 pubDate: "2026-12-02"
 ---
